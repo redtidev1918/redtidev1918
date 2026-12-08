@@ -31,6 +31,12 @@ The work is centered on content-platform tooling, plus some desktop apps, CLI / 
 | :-- | :-- | :-: |
 | [**TelePost**](https://github.com/redtidev1918/TelePost) | Telegram channel posting, review and automation platform | [Docs](https://redtidev1918.github.io/TelePost/) |
 
+### Game development
+
+| Project | Description | Docs |
+| :-- | :-- | :-: |
+| [**UEAgentDevKit**](https://github.com/redtidev1918/UEAgentDevKit) | Open-source Unreal Engine development toolkit (CLI, MCP, Agent Skills) for Windows and macOS | [Docs](https://redtidev1918.github.io/UEAgentDevKit/) |
+
 ### More projects
 
 | Project | Description | Docs |

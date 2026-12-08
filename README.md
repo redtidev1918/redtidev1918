@@ -31,6 +31,12 @@
 | :-- | :-- | :-: |
 | [**TelePost**](https://github.com/redtidev1918/TelePost) | Telegram 频道投稿、审核与自动化发布平台 | [文档](https://redtidev1918.github.io/TelePost/) |
 
+### 游戏开发
+
+| Project | Description | Docs |
+| :-- | :-- | :-: |
+| [**UEAgentDevKit**](https://github.com/redtidev1918/UEAgentDevKit) | 面向 Unreal Engine 的开源开发工具（CLI / MCP / Agent Skills），支持 Windows / macOS | [文档](https://redtidev1918.github.io/UEAgentDevKit/) |
+
 ### 更多项目
 
 | Project | Description | Docs |
