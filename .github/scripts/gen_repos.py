@@ -24,11 +24,13 @@ CATEGORIES = [
     ("DeviantArt", ["DAKit", "DAViewer", "DeviantDrop", "deviantart-downloader"]),
     ("Pixiv", ["PixivFlow", "pixivflow-desktop", "pixivflow-webui", "pixiv-token-getter"]),
     ("Telegram", ["TelePost", "TelePress", "pixivflow-telepost-deploy"]),
+    ("游戏开发", ["UEAgentDevKit", "ludum"]),
     ("发布工具", ["releasegraph"]),
-    ("更多项目", ["Graf", "NekoTime", "ludum", "ParaNote", "docsite"]),
+    ("更多项目", ["Graf", "NekoTime", "ParaNote", "docsite"]),
 ]
 
 CAT_EN = {
+    "游戏开发": "Game development",
     "发布工具": "Publishing tools",
     "Skills": "Skills",
     "更多项目": "More projects",
@@ -51,6 +53,7 @@ DESC = {
     "DeviantDrop": "Telegram 机器人：发 DeviantArt 作品链接，回传原图/视频/GIF 并附原页面链接",
     "deviantart-downloader": "DeviantArt 批量下载器",
     "NekoTime": "支持自定义 GIF 主题的桌面悬浮猫娘时钟",
+    "UEAgentDevKit": "面向 Unreal Engine 的开源开发工具（CLI / MCP / Agent Skills），支持 Windows / macOS",
     "ludum": "引擎无关、零运行时依赖的 TypeScript 游戏系统库",
     "docsite": "零依赖 docsify 文档站脚手架",
 }
@@ -71,6 +74,7 @@ DESC_EN = {
     "DeviantDrop": "Telegram bot: send a DeviantArt link, get the original image/video/GIF back with the source page",
     "deviantart-downloader": "Bulk downloader for DeviantArt",
     "NekoTime": "Desktop floating catgirl clock with custom GIF themes",
+    "UEAgentDevKit": "Open-source Unreal Engine development toolkit (CLI, MCP, Agent Skills) for Windows and macOS",
     "ludum": "Engine-agnostic, zero-runtime-dependency TypeScript game systems library",
     "docsite": "Zero-dependency docsify docs site scaffold",
 }

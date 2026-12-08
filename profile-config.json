@@ -15,6 +15,7 @@
     "releasegraph": {"showcase": false},
     "Graf": {"showcase": true},
     "NekoTime": {"showcase": true},
+    "UEAgentDevKit": {"showcase": true},
     "ludum": {"showcase": false},
     "ParaNote": {"showcase": false},
     "docsite": {"showcase": false},
