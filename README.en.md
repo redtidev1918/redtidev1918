@@ -6,7 +6,7 @@ Mostly vibe-coding projects that interest me.
 
 The work is centered on content-platform tooling, plus some desktop apps, CLI / SDKs, and game-related projects.
 
-![stats](generated/stats.svg?v=1797177629)
+![stats](generated/stats.svg?v=1797269316)
 
 ## Projects
 
